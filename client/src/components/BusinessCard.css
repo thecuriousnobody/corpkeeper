@@ -1,0 +1,113 @@
+.business-card {
+  padding: 24px;
+  cursor: pointer;
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.business-card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary);
+  transform: translateY(-2px);
+}
+
+.business-card-header {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.business-card-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--gray-900);
+}
+
+.business-card-badges {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.business-card-deadline {
+  padding: 12px;
+  border-radius: var(--radius);
+  border-left: 3px solid var(--gray-300);
+  background: var(--gray-50);
+}
+
+.business-card-deadline.deadline-overdue {
+  border-left-color: var(--danger);
+  background: var(--danger-light);
+}
+
+.business-card-deadline.deadline-soon {
+  border-left-color: var(--warning);
+  background: var(--warning-light);
+}
+
+.business-card-deadline.deadline-ok {
+  border-left-color: var(--success);
+  background: var(--success-light);
+}
+
+.deadline-label {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--gray-500);
+  margin-bottom: 4px;
+}
+
+.deadline-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--gray-900);
+  margin-bottom: 2px;
+}
+
+.deadline-date {
+  font-size: 13px;
+  color: var(--gray-700);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.deadline-days {
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.deadline-overdue .deadline-days {
+  color: var(--danger);
+}
+
+.deadline-soon .deadline-days {
+  color: #92400e;
+}
+
+.deadline-ok .deadline-days {
+  color: var(--success);
+}
+
+.business-card-footer {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 500;
+  margin-top: auto;
+}
+
+.business-card-view {
+  transition: var(--transition);
+}
+
+.business-card:hover .business-card-view {
+  text-decoration: underline;
+}

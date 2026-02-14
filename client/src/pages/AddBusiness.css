@@ -1,0 +1,271 @@
+.add-business {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.add-business-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.add-business-header h1 {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* Steps Progress */
+.steps-progress {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.step-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.step-item:not(:last-child)::after {
+  content: '';
+  display: block;
+  width: 40px;
+  height: 2px;
+  background: var(--gray-300);
+  margin-left: 8px;
+}
+
+.step-item.step-completed:not(:last-child)::after {
+  background: var(--primary);
+}
+
+.step-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 600;
+  background: var(--gray-200);
+  color: var(--gray-500);
+  flex-shrink: 0;
+  transition: var(--transition);
+}
+
+.step-active .step-circle {
+  background: var(--primary);
+  color: white;
+}
+
+.step-completed .step-circle {
+  background: var(--primary);
+  color: white;
+}
+
+.step-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--gray-500);
+}
+
+.step-active .step-label {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.step-completed .step-label {
+  color: var(--gray-700);
+}
+
+/* Form Card */
+.add-business-form {
+  padding: 32px;
+}
+
+.step-content {
+  margin-bottom: 24px;
+}
+
+.step-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--gray-900);
+  margin-bottom: 4px;
+}
+
+.step-description {
+  font-size: 14px;
+  color: var(--gray-500);
+  margin-bottom: 24px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+/* Members */
+.members-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.member-row {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 16px;
+  background: var(--gray-50);
+  border-radius: var(--radius);
+  border: 1px solid var(--gray-200);
+}
+
+.member-fields {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+}
+
+.member-fields .form-group {
+  margin-bottom: 0;
+}
+
+.member-remove-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: none;
+  color: var(--gray-500);
+  border-radius: var(--radius);
+  cursor: pointer;
+  margin-top: 24px;
+  transition: var(--transition);
+}
+
+.member-remove-btn:hover {
+  background: var(--danger-light);
+  color: var(--danger);
+}
+
+/* Review */
+.review-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.review-section h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--gray-700);
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.review-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.review-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.review-label {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--gray-500);
+}
+
+.review-value {
+  font-size: 15px;
+  color: var(--gray-900);
+}
+
+.review-members {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.review-member {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  background: var(--gray-50);
+  border-radius: var(--radius);
+}
+
+.review-member-name {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.review-member-email {
+  font-size: 13px;
+  color: var(--gray-500);
+  margin-left: auto;
+}
+
+/* Step Actions */
+.step-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 24px;
+  border-top: 1px solid var(--gray-200);
+}
+
+.step-actions-right {
+  margin-left: auto;
+}
+
+@media (max-width: 640px) {
+  .add-business-form {
+    padding: 20px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .member-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .review-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .steps-progress {
+    flex-wrap: wrap;
+  }
+
+  .step-item:not(:last-child)::after {
+    width: 20px;
+  }
+
+  .step-label {
+    display: none;
+  }
+}
